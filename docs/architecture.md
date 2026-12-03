@@ -41,7 +41,7 @@ Page-specifieke styling staat inline in een `<style>` blok in de `<head>` van el
 - **Domein:** `bureaudnk.nl`. WWW redirect via 301 (zie commit 3a05174).
 - **Repo:** `github.com/stevenkoopmans-dnk/bureaudnk-website`.
 
-Globale CLAUDE.md noemt Firebase Hosting als standaard voor andere projecten. Voor Bureau DNK geldt Cloudflare Pages. Houd de projectspecifieke setup aan.
+Account en wrangler-login: globale CLAUDE.md, Cloudflare.
 
 ## E-mail en het contactformulier
 
