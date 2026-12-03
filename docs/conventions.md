@@ -66,7 +66,7 @@ Of via de preview-tool met de launch-config in `.claude/launch.json` (naam: `dnk
   - "Scope nav-styling naar nav#nav om footer-nav niet te raken"
   - "Vervang Cloudflare-function door directe Formspree-submit"
   - "Vaste teal nav-balk op contact met inverted items"
-- Co-author footer met `Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>` op commits die met Claude zijn gedaan
+- Co-author footer op commits die met Claude zijn gedaan: de `Co-Authored-By`-regel die Claude Code meegeeft (modelnaam wisselt per versie)
 
 ## Per branch
 
